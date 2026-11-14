@@ -938,5 +938,60 @@
       "fa": "به‌جای تمرکز صرف بر رزرو، تمام لحظه‌های بین «پیدا کردن دستگاه» تا «آزاد شدن آن برای نفر بعد» را بررسی کنید. یک راه ارتباطی جایگزین برای کسی در نظر بگیرید که اعلان تلفن را دریافت نمی‌کند.",
       "en": "Look beyond booking and map every moment between finding a machine and making it available to the next person. Include an alternative way to communicate with someone who may not receive phone notifications."
     }
+  },
+  {
+    "date": "2026-11-07",
+    "difficulty": {
+      "fa": "متوسط",
+      "en": "Intermediate"
+    },
+    "timebox": {
+      "fa": "۹۰ دقیقه",
+      "en": "90 minutes"
+    },
+    "category": {
+      "fa": "طراحی خدمات و دسترس‌پذیری",
+      "en": "Service Design & Accessibility"
+    },
+    "title": {
+      "fa": "پیوستن آسان‌تر به جلسهٔ کار در باغچهٔ محله",
+      "en": "Making Neighborhood Garden Work Sessions Easier to Join"
+    },
+    "scenario": {
+      "fa": "یک باغچهٔ محلی هر هفته جلسه‌هایی برای کاشت، آبیاری، هرس و تمیزکاری برگزار می‌کند. افراد از طریق یک صفحهٔ سادهٔ وب با زمان و نوع کار آشنا می‌شوند، اما نمی‌دانند کدام فعالیت برایشان مناسب است، چه وسایلی لازم دارند یا اگر دیر برسند از کجا باید شروع کنند. برگزارکنندگان هم می‌خواهند ظرفیت هر جلسه و نیازهای دسترس‌پذیری افراد را بدون جمع‌آوری اطلاعات غیرضروری مدیریت کنند.",
+      "en": "A neighborhood garden hosts weekly sessions for planting, watering, pruning, and cleanup. People use a simple web page to learn about the time and type of work, but they are unsure which activity suits them, what to bring, or where to start if they arrive late. Organizers also need to manage each session’s capacity and accessibility needs without collecting unnecessary personal information."
+    },
+    "challenge": {
+      "fa": "یک تجربهٔ ثبت‌نام و ورود به جلسه طراحی کنید که به افراد کمک کند فعالیت مناسب خود را انتخاب کنند، با آمادگی به باغچه برسند و در محل بدانند چه کاری انجام دهند. نشان دهید این تجربه چگونه برای توانایی‌های حرکتی و حسی متفاوت، حضور کوتاه‌مدت یا بدون تجهیزات شخصی، و تغییر برنامه در آخرین لحظه قابل استفاده می‌ماند.",
+      "en": "Design a signup and arrival experience that helps people choose a suitable activity, arrive prepared, and know what to do on site. Show how the experience remains usable for different mobility and sensory needs, short visits, people without personal equipment, and last-minute schedule changes."
+    },
+    "constraints": {
+      "fa": [
+        "راهکار باید با یک صفحهٔ وب واکنش‌گرا و پیامک اختیاری قابل استفاده باشد؛ نصب اپلیکیشن الزامی نیست.",
+        "حداقل سه نوع فعالیت با مدت، میزان تلاش بدنی، تجهیزات موجود و گزینه‌های دسترس‌پذیری متفاوت تعریف کنید.",
+        "اطلاعات حساس یا غیرضروری جمع‌آوری نکنید؛ افراد باید بتوانند فقط نیاز عملی خود را، در صورت تمایل، بیان کنند."
+      ],
+      "en": [
+        "The solution must work through a responsive web page with optional SMS; installing an app cannot be required.",
+        "Define at least three activities with different durations, physical demands, available equipment, and accessibility options.",
+        "Do not collect sensitive or unnecessary information; people should be able to share only a practical need, if they choose."
+      ]
+    },
+    "deliverables": {
+      "fa": [
+        "یک فلو یا نقشهٔ تجربه از انتخاب جلسه تا ورود و شروع کار",
+        "دو تا چهار وایرفریم برای فهرست فعالیت‌ها، ثبت‌نام و دستورالعمل ورود",
+        "سه تصمیم طراحی را همراه با دلیل، از جمله یک تصمیم دربارهٔ دسترس‌پذیری، توضیح دهید."
+      ],
+      "en": [
+        "A flow or journey map from choosing a session through arrival and getting started",
+        "Two to four wireframes for the activity list, signup, and arrival instructions",
+        "Explain three design decisions and their rationale, including at least one accessibility decision."
+      ]
+    },
+    "hint": {
+      "fa": "به‌جای پرسیدن «چه محدودیتی دارید؟»، از ویژگی‌های قابل مشاهدهٔ هر فعالیت شروع کنید: مدت، سطح تلاش، امکان نشستن، ابزار موجود و مسیر ورود. برای تغییر برنامه نیز یک مسیر سادهٔ لغو یا جابه‌جایی در نظر بگیرید.",
+      "en": "Instead of asking “What is your limitation?”, start with observable activity details: duration, effort level, seating, available tools, and the arrival route. Include a simple way to cancel or switch when plans change."
+    }
   }
 ]
