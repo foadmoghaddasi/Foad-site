@@ -993,5 +993,60 @@
       "fa": "به‌جای پرسیدن «چه محدودیتی دارید؟»، از ویژگی‌های قابل مشاهدهٔ هر فعالیت شروع کنید: مدت، سطح تلاش، امکان نشستن، ابزار موجود و مسیر ورود. برای تغییر برنامه نیز یک مسیر سادهٔ لغو یا جابه‌جایی در نظر بگیرید.",
       "en": "Instead of asking “What is your limitation?”, start with observable activity details: duration, effort level, seating, available tools, and the arrival route. Include a simple way to cancel or switch when plans change."
     }
+  },
+  {
+    "date": "2026-11-14",
+    "difficulty": {
+      "fa": "متوسط",
+      "en": "Intermediate"
+    },
+    "timebox": {
+      "fa": "۹۰ دقیقه",
+      "en": "90 minutes"
+    },
+    "category": {
+      "fa": "طراحی خدمات و دسترس‌پذیری",
+      "en": "Service Design & Accessibility"
+    },
+    "title": {
+      "fa": "درخواست سادهٔ نسخهٔ دسترس‌پذیر کتاب",
+      "en": "Requesting an Accessible Book Format"
+    },
+    "scenario": {
+      "fa": "یک کتابخانهٔ عمومی می‌تواند بعضی کتاب‌ها را در قالب‌های جایگزین مانند چاپ درشت، فایل متنی ساختاریافته یا نسخهٔ صوتی تهیه کند. در حال حاضر مراجعه‌کنندگان باید از چند مسیر مختلف دربارهٔ امکان تهیه، زمان آماده‌شدن و نحوهٔ دریافت بپرسند؛ در نتیجه بسیاری از آن‌ها از ادامهٔ درخواست منصرف می‌شوند. کتابخانه می‌خواهد این خدمت را بدون نیاز به نصب اپلیکیشن و برای استفادهٔ حضوری یا آنلاین شفاف‌تر کند.",
+      "en": "A public library can provide some books in alternative formats, such as large print, structured text, or audio. Today, patrons must ask through several different channels about availability, turnaround time, and pickup, so many abandon the request. The library wants to make the service clearer for both in-person and online use, without requiring an app."
+    },
+    "challenge": {
+      "fa": "یک تجربهٔ کوتاه و فراگیر طراحی کنید که به مراجعه‌کننده کمک کند کتاب را پیدا کند، قالب مناسب را انتخاب کند، درخواست را ثبت کند و بداند بعداً چه اتفاقی می‌افتد. روی تصمیم‌های مهم، پیام‌های وضعیت و راه‌های جایگزین برای افرادی که فرم آنلاین را نمی‌توانند یا نمی‌خواهند استفاده کنند تمرکز کنید.",
+      "en": "Design a concise, inclusive experience that helps a patron find a book, choose a suitable format, submit a request, and understand what happens next. Focus on key decisions, status messaging, and alternative ways to complete the request for people who cannot or do not want to use an online form."
+    },
+    "constraints": {
+      "fa": [
+        "تجربه باید با صفحه‌خوان، صفحه‌کلید و بزرگ‌نمایی مرورگر قابل استفاده باشد.",
+        "حداکثر چهار نوع قالب را نمایش دهید و تفاوت آن‌ها را با زبان ساده توضیح دهید.",
+        "برای ثبت درخواست، اطلاعات غیرضروری مانند نوع ناتوانی یا جزئیات شخصی حساس را نخواهید؛ یک مسیر حضوری یا تلفنی جایگزین نیز پیشنهاد دهید."
+      ],
+      "en": [
+        "The experience must work with a screen reader, keyboard navigation, and browser zoom.",
+        "Show no more than four format options and explain their differences in plain language.",
+        "Do not ask for unnecessary information such as a disability type or sensitive personal details; include an in-person or phone alternative."
+      ]
+    },
+    "deliverables": {
+      "fa": [
+        "یک فلو یا نقشهٔ ساده از مراحل جست‌وجو تا دریافت نتیجه",
+        "دو تا چهار وایرفریم برای انتخاب قالب، ثبت درخواست و نمایش وضعیت",
+        "سه تصمیم طراحی با توضیح کوتاه دربارهٔ دسترس‌پذیری، شفافیت یا کاهش سردرگمی"
+      ],
+      "en": [
+        "A simple flow or journey map from searching to receiving an outcome",
+        "Two to four wireframes covering format selection, request submission, and status updates",
+        "Three design decisions with brief rationales tied to accessibility, clarity, or reduced confusion"
+      ]
+    },
+    "hint": {
+      "fa": "به‌جای پنهان‌کردن محدودیت‌های موجودی یا زمان آماده‌سازی، آن‌ها را زود و قابل‌فهم نشان دهید. وضعیت‌هایی مثل «نیاز به بررسی»، «در حال آماده‌سازی» و «آمادهٔ دریافت» را از هم متمایز کنید.",
+      "en": "Instead of hiding availability or turnaround limits, surface them early and explain them clearly. Distinguish statuses such as “needs review,” “being prepared,” and “ready for pickup.”"
+    }
   }
 ]

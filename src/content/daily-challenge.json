@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-14",
+  "date": "2026-11-21",
   "difficulty": {
     "fa": "متوسط",
     "en": "Intermediate"
@@ -9,47 +9,47 @@
     "en": "90 minutes"
   },
   "category": {
-    "fa": "طراحی خدمات و دسترس‌پذیری",
-    "en": "Service Design & Accessibility"
+    "fa": "طراحی تعامل و تصمیم‌گیری محصول",
+    "en": "Interaction design and product decision-making"
   },
   "title": {
-    "fa": "درخواست سادهٔ نسخهٔ دسترس‌پذیر کتاب",
-    "en": "Requesting an Accessible Book Format"
+    "fa": "قفسهٔ تبادل محله، بدون دردسر",
+    "en": "A Frictionless Neighborhood Swap Shelf"
   },
   "scenario": {
-    "fa": "یک کتابخانهٔ عمومی می‌تواند بعضی کتاب‌ها را در قالب‌های جایگزین مانند چاپ درشت، فایل متنی ساختاریافته یا نسخهٔ صوتی تهیه کند. در حال حاضر مراجعه‌کنندگان باید از چند مسیر مختلف دربارهٔ امکان تهیه، زمان آماده‌شدن و نحوهٔ دریافت بپرسند؛ در نتیجه بسیاری از آن‌ها از ادامهٔ درخواست منصرف می‌شوند. کتابخانه می‌خواهد این خدمت را بدون نیاز به نصب اپلیکیشن و برای استفادهٔ حضوری یا آنلاین شفاف‌تر کند.",
-    "en": "A public library can provide some books in alternative formats, such as large print, structured text, or audio. Today, patrons must ask through several different channels about availability, turnaround time, and pickup, so many abandon the request. The library wants to make the service clearer for both in-person and online use, without requiring an app."
+    "fa": "در یک مرکز محله، قفسه‌ای برای اهدای وسایل سالم و برداشتن رایگان آن‌ها راه‌اندازی شده است. افراد می‌توانند وسایلی مانند کتاب، ظرف آشپزخانه یا لوازم کوچک خانه را بگذارند یا بردارند. اما برچسب‌های ناقص، رزروهای نامشخص و انباشته‌شدن وسایل باعث شده استفاده از قفسه برای اهداکنندگان و دریافت‌کنندگان دشوار شود. مرکز محله می‌خواهد یک تجربهٔ دیجیتال ساده در کنار قفسه داشته باشد؛ بدون اینکه استفاده از خود قفسه اجباری یا ثبت اطلاعات شخصی زیاد باشد.",
+    "en": "A community center has created a shelf where people can leave usable household items and take things for free. Items may include books, kitchenware, or small home goods. Incomplete labels, unclear holds, and overcrowding have made the shelf difficult to use for both donors and recipients. The center wants a simple digital companion experience—without requiring people to use it or collect more personal information than necessary."
   },
   "challenge": {
-    "fa": "یک تجربهٔ کوتاه و فراگیر طراحی کنید که به مراجعه‌کننده کمک کند کتاب را پیدا کند، قالب مناسب را انتخاب کند، درخواست را ثبت کند و بداند بعداً چه اتفاقی می‌افتد. روی تصمیم‌های مهم، پیام‌های وضعیت و راه‌های جایگزین برای افرادی که فرم آنلاین را نمی‌توانند یا نمی‌خواهند استفاده کنند تمرکز کنید.",
-    "en": "Design a concise, inclusive experience that helps a patron find a book, choose a suitable format, submit a request, and understand what happens next. Focus on key decisions, status messaging, and alternative ways to complete the request for people who cannot or do not want to use an online form."
+    "fa": "تجربه‌ای طراحی کنید که به افراد کمک کند یک وسیله را واضح معرفی کنند، وسایل موجود را پیدا کنند و در صورت نیاز برای برداشتن آن‌ها یک مهلت کوتاه بگیرند. راه‌حل شما باید قوانین ساده‌ای برای جلوگیری از رزروهای فراموش‌شده و انباشته‌شدن قفسه داشته باشد، در حالی که افراد بدون گوشی هوشمند یا با نیازهای دسترسی متفاوت همچنان بتوانند از قفسه استفاده کنند.",
+    "en": "Design an experience that helps people describe an item clearly, discover what is available, and optionally place a short hold for pickup. Include simple rules to prevent abandoned holds and shelf overcrowding, while ensuring that people without smartphones or with different access needs can still use the shelf."
   },
   "constraints": {
     "fa": [
-      "تجربه باید با صفحه‌خوان، صفحه‌کلید و بزرگ‌نمایی مرورگر قابل استفاده باشد.",
-      "حداکثر چهار نوع قالب را نمایش دهید و تفاوت آن‌ها را با زبان ساده توضیح دهید.",
-      "برای ثبت درخواست، اطلاعات غیرضروری مانند نوع ناتوانی یا جزئیات شخصی حساس را نخواهید؛ یک مسیر حضوری یا تلفنی جایگزین نیز پیشنهاد دهید."
+      "فقط یک جریان اصلی را با جزئیات طراحی کنید: گذاشتن وسیله یا برداشتن وسیله؛ در جریان دیگر فقط منطق و نقاط ورود را مشخص کنید.",
+      "رزرو باید محدود و زمان‌دار باشد؛ از ایجاد رقابت، شمارش معکوس هیجانی یا پیام‌های فریبنده استفاده نکنید.",
+      "راه‌حل باید با یک پوستر یا برگهٔ چاپی در کنار قفسه و بدون نیاز به حساب کاربری نیز قابل استفاده باشد."
     ],
     "en": [
-      "The experience must work with a screen reader, keyboard navigation, and browser zoom.",
-      "Show no more than four format options and explain their differences in plain language.",
-      "Do not ask for unnecessary information such as a disability type or sensitive personal details; include an in-person or phone alternative."
+      "Detail one primary flow—leaving an item or taking an item—and define the entry points and logic for the other flow.",
+      "Any hold must be limited and time-bound; do not use competition, urgency tricks, or manipulative messaging.",
+      "The experience must remain usable through a printed sign or form beside the shelf and without requiring an account."
     ]
   },
   "deliverables": {
     "fa": [
-      "یک فلو یا نقشهٔ ساده از مراحل جست‌وجو تا دریافت نتیجه",
-      "دو تا چهار وایرفریم برای انتخاب قالب، ثبت درخواست و نمایش وضعیت",
-      "سه تصمیم طراحی با توضیح کوتاه دربارهٔ دسترس‌پذیری، شفافیت یا کاهش سردرگمی"
+      "یک فلوچارت کوتاه برای جریان اصلی و قوانین مربوط به مهلت نگهداری وسیله.",
+      "سه تا پنج وایرفریم برای نمایش وسایل، ثبت یا برداشتن وسیله، و وضعیت مهلت نگهداری.",
+      "متن‌های رابط کاربری و برچسب‌های پیشنهادی برای پوستر کنار قفسه، همراه با توضیحی کوتاه دربارهٔ یک تصمیم دسترس‌پذیری و یک معیار موفقیت."
     ],
     "en": [
-      "A simple flow or journey map from searching to receiving an outcome",
-      "Two to four wireframes covering format selection, request submission, and status updates",
-      "Three design decisions with brief rationales tied to accessibility, clarity, or reduced confusion"
+      "A short flowchart for the primary flow, including the rules for hold duration.",
+      "Three to five wireframes covering item discovery, leaving or taking an item, and hold status.",
+      "Suggested interface copy and shelf-sign labels, plus a brief rationale for one accessibility decision and one success metric."
     ]
   },
   "hint": {
-    "fa": "به‌جای پنهان‌کردن محدودیت‌های موجودی یا زمان آماده‌سازی، آن‌ها را زود و قابل‌فهم نشان دهید. وضعیت‌هایی مثل «نیاز به بررسی»، «در حال آماده‌سازی» و «آمادهٔ دریافت» را از هم متمایز کنید.",
-    "en": "Instead of hiding availability or turnaround limits, surface them early and explain them clearly. Distinguish statuses such as “needs review,” “being prepared,” and “ready for pickup.”"
+    "fa": "ابتدا وضعیت هر وسیله را شفاف کنید: موجود، موقتاً نگه‌داشته‌شده، برداشته‌شده یا نیازمند مرتب‌سازی. سپس تصمیم بگیرید کدام اطلاعات واقعاً برای اعتماد و انتخاب لازم است و کدام‌یک فقط بار اضافی ایجاد می‌کند.",
+    "en": "Start by making each item’s state explicit: available, temporarily held, taken, or needing review. Then decide which information is genuinely needed for trust and choice, and which details would only add burden."
   }
 }
