@@ -59,7 +59,9 @@
 .snapp-footer { padding-bottom: 3rem; }
 @media (max-width: 899px) {
   .snapp-hero { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; padding-block: 1rem 1.5rem; }
-  .snapp-hero .snapp-image { width: min(100%, 12rem, 24svh); }
+  .snapp-hero .snapp-image { width: min(100%, 22rem); }
+  .snapp-hero .snapp-image-frame { aspect-ratio: auto; border-radius: 1.25rem; }
+  .snapp-hero .snapp-image picture, .snapp-hero .snapp-image img { height: auto; }
   .snapp-hero h1 { font-size: clamp(1.85rem, 5vw, 2.5rem); }
 }
 @media (max-width: 599px) {
