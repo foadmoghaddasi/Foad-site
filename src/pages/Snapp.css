@@ -1,0 +1,74 @@
+.snapp-page {
+  min-height: 100vh;
+  color: var(--foreground);
+  background: radial-gradient(ellipse at 80% 0, color-mix(in oklab, #315efb 12%, transparent), transparent 42rem), var(--background);
+}
+.snapp-shell, .snapp-footer { width: min(70rem, calc(100% - 2.5rem)); margin-inline: auto; }
+.snapp-shell { padding-top: 6.5rem; }
+.snapp-back-link:hover { color: var(--foreground); }
+.snapp-page a:focus-visible { outline: 2px solid #7596ff; outline-offset: 5px; border-radius: 3px; }
+.snapp-hero { display: grid; grid-template-columns: 1.15fr 0.85fr; align-items: center; justify-items: center; gap: clamp(1.5rem, 4vw, 3rem); padding-block: 1rem 2rem; }
+.snapp-hero > div:first-child { min-width: 0; width: 100%; text-align: start; }
+.snapp-hero .snapp-tags { justify-content: flex-start; }
+.snapp-eyebrow { margin: 0 0 1rem; color: var(--accent); font-size: 0.875rem; font-weight: 600; line-height: 1.6; }
+.snapp-hero h1 { margin: 0; font-size: clamp(2rem, 3.7vw, 3.5rem); line-height: 1.25; font-weight: 700; text-wrap: balance; }
+.snapp-page[dir="rtl"] .snapp-hero h1 { line-height: 1.35; }
+.snapp-summary { margin-block: 1.25rem; color: var(--muted); font-size: 1.125rem; line-height: 1.75; }
+.snapp-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; list-style: none; }
+.snapp-tags li { padding: 0.4rem 0.8rem; border: 1px solid var(--border); border-radius: 999px; font-size: 0.875rem; }
+.snapp-hero .snapp-image { width: min(100%, 20rem, 48svh); margin-inline: auto; }
+.snapp-hero .snapp-image-frame { min-height: 0; aspect-ratio: 4 / 5; }
+.snapp-hero .snapp-image picture { height: 100%; }
+.snapp-hero .snapp-image img { height: 100%; object-fit: contain; }
+.snapp-page .snapp-hero .snapp-image-placeholder { min-height: 0; height: 100%; padding: 1rem; }
+.snapp-hero .snapp-image figcaption { margin-top: 0.5rem; font-size: 0.75rem; line-height: 1.5; text-align: center; }
+.snapp-story { max-width: 46.25rem; margin-inline: auto; }
+.snapp-section { padding-block: 2rem; border-top: 1px solid var(--border); }
+.snapp-section h2 { margin: 0 0 1rem; font-size: clamp(1.8rem, 3.5vw, 2.5rem); font-weight: 600; line-height: 1.4; text-wrap: balance; }
+.snapp-section p:not(.snapp-eyebrow) { font-size: 1.125rem; line-height: 1.75; }
+.snapp-section p + p { margin-top: 0.75rem; }
+.snapp-section .snapp-image { margin-top: 1.5rem; }
+.snapp-questions { margin-block: 1.25rem; padding: clamp(1.25rem, 3vw, 1.75rem); border-inline-start: 3px solid var(--accent); border-radius: 0.75rem; background: color-mix(in oklab, var(--accent) 7%, var(--surface)); }
+.snapp-questions p { margin: 0; font-size: clamp(1.35rem, 2.8vw, 1.8rem) !important; font-weight: 500; line-height: 1.65 !important; }
+.snapp-comparison { display: grid; grid-template-columns: minmax(0, 1fr) 2.25rem minmax(0, 1fr); column-gap: 0.5rem; margin-top: 1.5rem; }
+/* Share the text and image rows so wrapping never shifts one screenshot down. */
+.snapp-comparison-panel { display: grid; grid-template-rows: subgrid; grid-row: 1 / span 4; min-width: 0; padding: 1.5rem; border: 1px solid var(--border); border-radius: 1.5rem; background: var(--surface); }
+.snapp-comparison-panel:first-child { grid-column: 1; }
+.snapp-comparison-panel.snapp-proposal { grid-column: 3; }
+.snapp-comparison-panel h3 { font-size: 1.25rem; font-weight: 600; line-height: 1.6; }
+.snapp-comparison-panel p:not(.snapp-eyebrow) { margin-top: 0.75rem; font-size: 1rem; }
+.snapp-proposal { border-color: color-mix(in oklab, var(--accent) 45%, var(--border)); }
+.snapp-comparison .snapp-image-frame { min-height: 0; aspect-ratio: 4 / 5; border-radius: 1rem; }
+.snapp-comparison .snapp-image picture, .snapp-comparison .snapp-image img { height: 100%; }
+.snapp-comparison .snapp-image img { object-fit: contain; }
+.snapp-comparison-arrow { grid-column: 2; grid-row: 4; align-self: center; display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border: 1px solid var(--border); border-radius: 50%; color: var(--accent); background: var(--surface); }
+.snapp-page[dir="rtl"] .snapp-comparison-arrow svg { transform: scaleX(-1); }
+.snapp-note { color: var(--muted); font-size: 0.875rem !important; line-height: 1.65 !important; }
+.snapp-twist { max-width: 46.25rem; margin: 2rem auto; padding: clamp(1.25rem, 3vw, 2rem); border: 1px solid color-mix(in oklab, var(--accent) 30%, var(--border)); border-radius: 1.5rem; background: radial-gradient(ellipse at 15% 0%, color-mix(in oklab, var(--accent) 12%, transparent), transparent 70%), var(--surface); }
+.snapp-twist .snapp-eyebrow { margin-bottom: 0.5rem; }
+.snapp-twist h2 { margin-block: 0 0.75rem; font-size: clamp(1.6rem, 3vw, 2.25rem); font-weight: 650; line-height: 1.4; text-wrap: balance; }
+.snapp-page[dir="rtl"] .snapp-twist h2 { line-height: 1.4; }
+.snapp-discovery { color: var(--muted); font-size: 1rem; line-height: 1.75; }
+.snapp-twist-copy { margin-top: 1rem; }
+.snapp-twist-copy p, .snapp-twist-reflection { font-size: 1rem; line-height: 1.75; }
+.snapp-twist-copy p + p { margin-top: 0.75rem; }
+.snapp-twist-reflection { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+.snapp-statement { margin: 1.75rem 0 0; padding-block: 1.5rem; border-top: 2px solid var(--accent); }
+.snapp-statement p { margin: 0; font-size: clamp(1.65rem, 3.4vw, 2.5rem) !important; font-weight: 600; line-height: 1.55 !important; text-wrap: balance; }
+.snapp-back-link { display: inline-flex; padding-block: 0.75rem; color: var(--accent); font-size: 1rem; }
+.snapp-footer { padding-bottom: 3rem; }
+@media (max-width: 899px) {
+  .snapp-hero { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; padding-block: 1rem 1.5rem; }
+  .snapp-hero .snapp-image { width: min(100%, 12rem, 24svh); }
+  .snapp-hero h1 { font-size: clamp(1.85rem, 5vw, 2.5rem); }
+}
+@media (max-width: 599px) {
+  .snapp-shell, .snapp-footer { width: calc(100% - 2rem); }
+  .snapp-shell { padding-top: 6rem; }
+  .snapp-section { padding-block: 1.5rem; }
+  .snapp-comparison { grid-template-columns: minmax(0, 1fr); row-gap: 0.75rem; }
+  .snapp-comparison-panel { display: block; grid-row: auto; }
+  .snapp-comparison-panel.snapp-proposal, .snapp-comparison-arrow { grid-column: 1; }
+  .snapp-comparison-arrow { grid-row: auto; justify-self: center; }
+  .snapp-page[dir] .snapp-comparison-arrow svg { transform: rotate(90deg); }
+}

@@ -1,20 +1,13 @@
+import rtl from "tailwindcss-rtl";
+
 /** @type {import('tailwindcss').Config} */
 export default {
   content: ["./src/**/*.{js,jsx,ts,tsx}"],
   theme: {
     extend: {
-      fontFamily: { Kook: ["Kook"] },
+      fontFamily: { Kook: ["Kook"], kook: ["Kook", "sans-serif"] },
     },
   },
-  plugins: [require("tailwindcss-rtl")],
-};
-module.exports = {
-  theme: {
-    extend: {
-      fontFamily: {
-        kook: ["Kook", "sans-serif"],
-      },
-    },
-  },
+  plugins: [rtl],
 };
 

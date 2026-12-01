@@ -1,7 +1,6 @@
 import { Button } from "@heroui/react/button";
 import { Avatar } from "@heroui/react/avatar";
 import { Card } from "@heroui/react/card";
-import { Link } from "@heroui/react/link";
 import { Surface } from "@heroui/react/surface";
 import {
   ArrowCircleDown,
@@ -10,9 +9,7 @@ import {
   QuoteUp,
   Verify,
 } from "iconsax-react";
-import { useNavigate } from "react-router-dom";
 import { useState } from "react";
-import Image from "../assets/images/Slide.webp";
 import img1 from "../assets/images/img1.webp";
 import img2 from "../assets/images/img2.webp";
 import img3 from "../assets/images/img3.webp";
@@ -44,8 +41,6 @@ import img28 from "../assets/images/img28.webp";
 import img29 from "../assets/images/img29.webp";
 import img30 from "../assets/images/img30.webp";
 import img31 from "../assets/images/img31.webp";
-import panelImage from "../assets/images/panel-card.webp";
-import qursatImage from "../assets/images/qursat-card.webp";
 import maryamAvatar from "../assets/images/recom - maryam.jpeg";
 import Reveal from "./Reveal";
 import Footer from "./Footer";
@@ -140,141 +135,18 @@ const toEnglishDigits = (value: string) =>
 
 const Cards = () => {
   const { isFa, direction } = useLanguage();
-  const navigate = useNavigate();
   const [visibleProjects, setVisibleProjects] = useState(3);
   const hasMoreProjects = visibleProjects < projects.length;
 
   return (
     <Surface dir={direction} className="w-full bg-background pt-8 pb-14 text-foreground md:py-14">
       <section
-        id="case-studies"
+        aria-labelledby="portfolio-projects-title"
         className="mx-auto max-w-6xl scroll-mt-28 px-4"
       >
-        <Reveal>
-          <h2 className="mb-8 text-center text-2xl font-bold">
-            {isFa ? "کیس‌استادی‌ها" : "Case studies"}
-          </h2>
-        </Reveal>
-
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
-          <Reveal className="h-full">
-            <Card
-              variant="transparent"
-              className="case-study-card group h-full p-0"
-            >
-              <Card.Content className="absolute inset-0 p-0">
-                <img
-                  src={qursatImage}
-                  alt={isFa ? "کیس‌استادی Limevee" : "Limevee case study"}
-                  loading="lazy"
-                  decoding="async"
-                  className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-                />
-              </Card.Content>
-              <div className="case-study-overlay" aria-hidden="true" />
-              <Card.Header className="relative z-10 flex-col items-start gap-1 p-5 text-start text-white">
-                <p className="text-xs font-medium uppercase tracking-[0.18em] text-white/65">
-                  Limevee
-                </p>
-                <Card.Title className="text-lg font-semibold leading-7 text-white">
-                  {isFa
-                    ? "راه‌حل تماشای گروهی فیلم و سریال"
-                    : "A better way to choose what to watch together"}
-                </Card.Title>
-              </Card.Header>
-              <Card.Footer className="relative z-10 mt-auto justify-end p-4">
-                <Button
-                  size="lg"
-                  variant="secondary"
-                  className="case-study-action"
-                  onPress={() => navigate("/limevee")}
-                >
-                  {isFa ? "مطالعه کیس‌استادی" : "Read case study"}
-                  {isFa ? (
-                    <ArrowCircleLeft size="22" color="currentColor" variant="Broken" />
-                  ) : (
-                    <ArrowCircleRight size="22" color="currentColor" variant="Broken" />
-                  )}
-                </Button>
-              </Card.Footer>
-            </Card>
-          </Reveal>
-
-          <Reveal delay={70} className="h-full">
-            <Card
-              variant="transparent"
-              className="case-study-card group h-full p-0"
-            >
-              <Card.Content className="absolute inset-0 p-0">
-                <img
-                  src={Image}
-                  alt={isFa ? "فرایند طراحی اپلیکیشن حسابو" : "Hesabo app design process"}
-                  loading="lazy"
-                  decoding="async"
-                  className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-                />
-              </Card.Content>
-              <div className="case-study-overlay" aria-hidden="true" />
-              <Card.Header className="relative z-10 flex-col items-start gap-1 p-5 text-start text-white">
-                <p className="text-xs font-medium uppercase tracking-[0.18em] text-white/65">
-                  Hesabo App
-                </p>
-                <Card.Title className="text-lg font-semibold leading-7 text-white">
-                  {isFa ? "فرایند طراحی اپلیکیشن حسابو" : "Hesabo app design process"}
-                </Card.Title>
-              </Card.Header>
-              <Card.Footer className="relative z-10 mt-auto justify-end p-4">
-                <Button
-                  size="lg"
-                  variant="secondary"
-                  className="case-study-action"
-                  isDisabled
-                >
-                  {isFa ? "غیرقابل انتشار (NDA)" : "Not publishable (NDA)"}
-                </Button>
-              </Card.Footer>
-            </Card>
-          </Reveal>
-
-          <Reveal delay={140} className="h-full">
-            <Card
-              variant="transparent"
-              className="case-study-card group h-full p-0"
-            >
-              <Card.Content className="absolute inset-0 p-0">
-                <img
-                  src={panelImage}
-                  alt={isFa ? "طراحی پنل‌های مدیریت حسابو" : "Hesabo admin panel design"}
-                  loading="lazy"
-                  decoding="async"
-                  className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-                />
-              </Card.Content>
-              <div className="case-study-overlay" aria-hidden="true" />
-              <Card.Header className="relative z-10 flex-col items-start gap-1 p-5 text-start text-white">
-                <p className="text-xs font-medium uppercase tracking-[0.18em] text-white/65">
-                  Hesabo Panel
-                </p>
-                <Card.Title className="text-lg font-semibold leading-7 text-white">
-                  {isFa ? "طراحی پنل‌های مدیریت حسابو" : "Hesabo admin panel design"}
-                </Card.Title>
-              </Card.Header>
-              <Card.Footer className="relative z-10 mt-auto justify-end p-4">
-                <Button
-                  size="lg"
-                  variant="secondary"
-                  className="case-study-action"
-                  isDisabled
-                >
-                  {isFa ? "غیرقابل انتشار (NDA)" : "Not publishable (NDA)"}
-                </Button>
-              </Card.Footer>
-            </Card>
-          </Reveal>
-        </div>
 
         <Reveal>
-          <h2 className="mb-8 mt-20 text-center text-2xl font-bold">
+          <h2 id="portfolio-projects-title" className="mb-8 text-center text-2xl font-bold">
             {isFa ? "پروژه‌های UI/UX من" : "My UI/UX projects"}
           </h2>
         </Reveal>

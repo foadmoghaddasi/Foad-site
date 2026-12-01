@@ -13,6 +13,9 @@ import { Link } from "@heroui/react/link";
 import { Surface } from "@heroui/react/surface";
 import CustomCursor from "./components/CustomCursor";
 import Limevee from "./pages/Limevee";
+import Snapp from "./pages/Snapp";
+import AutomaticFare from "./pages/AutomaticFare";
+import { AUTOMATIC_FARE_PATH } from "./content/automatic-fare";
 import CV from "./pages/CV";
 import Articles from "./pages/Articles";
 import ArticleDetail from "./pages/ArticleDetail";
@@ -198,6 +201,8 @@ const App: React.FC = () => {
             }
           />
           <Route path="/limevee" element={<Limevee />} />
+          <Route path="/snapp" element={<Snapp />} />
+          <Route path={AUTOMATIC_FARE_PATH} element={<AutomaticFare />} />
           <Route path="/cv" element={<CV />} />
           <Route path="/articles" element={<Articles />} />
           <Route path="/articles/:slug" element={<ArticleDetail />} />

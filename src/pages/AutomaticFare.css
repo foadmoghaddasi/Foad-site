@@ -1,0 +1,47 @@
+/* Page-specific additions; layout, typography, cards and tokens come from the
+   existing Snapp case-study styles and HeroUI components. */
+.fare-page .snapp-hero h1 { font-size: clamp(1.85rem, 3.4vw, 3.25rem); }
+.fare-page .snapp-hero .snapp-image { width: min(100%, 26rem, 65svh); }
+.fare-page .snapp-hero .snapp-image-frame { aspect-ratio: 3 / 2; }
+.fare-page .snapp-section p { overflow-wrap: break-word; }
+.fare-page .fare-realization { padding-block: 1.5rem; margin-bottom: 0.75rem; }
+.fare-page .fare-pocket-statement { margin-block: 1.5rem; font-size: 1.5rem !important; font-weight: 600; }
+.fare-preferences { padding-inline-start: 1.5rem; margin-block: 1rem; list-style: disc; font-size: 1.125rem; line-height: 1.75; }
+.fare-concept-note { margin-block: 1rem; }
+.fare-image .snapp-image-placeholder { min-height: 18rem; }
+.fare-image.snapp-image-thumbnail .snapp-image-placeholder { height: 100%; }
+.fare-rain-placeholder {
+  background:
+    repeating-linear-gradient(112deg, transparent 0 3rem, color-mix(in oklab, #7596ff 12%, transparent) 3rem 3.06rem, transparent 3.06rem 5rem),
+    radial-gradient(ellipse at 50% 80%, color-mix(in oklab, #7596ff 16%, transparent), transparent 70%);
+}
+.fare-page .fare-flow { margin: 1.25rem 0; }
+.fare-flow figcaption { margin-bottom: 0.75rem; font-size: 1rem; font-weight: 600; line-height: 1.6; }
+.fare-flow ol { display: flex; gap: 1.25rem; padding: 0; list-style: none; }
+.fare-flow li { position: relative; display: grid; flex: 1 1 0; min-width: 0; place-items: center; min-height: 5rem; padding: 0.75rem 0.5rem; border: 1px solid var(--border); border-radius: 1rem; background: var(--surface); font-size: 0.875rem; line-height: 1.6; text-align: center; }
+.fare-flow-arrow { position: absolute; inset-inline-end: -1.1rem; top: 50%; margin-top: -0.8rem; color: var(--muted); }
+.fare-flow-repeating { padding-bottom: 1rem; border-bottom: 1px dashed var(--accent); border-radius: 0 0 1rem 1rem; }
+.fare-journey-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; align-items: stretch; gap: 1.25rem; margin-block: 1.5rem; }
+.fare-journey-card { min-width: 0; height: 100%; padding: clamp(1.25rem, 3vw, 1.75rem); border: 1px solid var(--border); border-radius: 1.5rem; background: var(--surface); box-shadow: none; }
+.fare-journey-card .fare-journey-heading { display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; min-block-size: 7rem; padding: 0 0 1rem; border-bottom: 1px solid var(--border); }
+.fare-page .fare-journey-label { margin: 0; color: var(--muted); font-size: 0.875rem !important; line-height: 1.6 !important; }
+.fare-journey-heading h3 { margin: 0; font-size: 1.25rem; font-weight: 600; line-height: 1.5; text-wrap: balance; }
+.fare-journey-card .fare-journey-body { display: block; padding: 1rem 0 0; }
+.fare-journey-steps { margin: 0; padding: 0; list-style: none; }
+.fare-journey-steps li { position: relative; display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); gap: 0.75rem; align-items: start; min-block-size: 3.5rem; padding-block-end: 0.75rem; }
+.fare-journey-steps li:not(:last-child)::before { content: ""; position: absolute; inset-inline-start: 1.0625rem; top: 2.25rem; bottom: 0; width: 1px; background: var(--border); }
+.fare-journey-marker { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border: 1px solid var(--border); border-radius: 50%; color: var(--muted); font-size: 1rem; font-weight: 500; }
+.fare-journey-step-text { padding-top: 0.2rem; font-size: 1rem; line-height: 1.65; overflow-wrap: break-word; }
+.fare-journey-after { border-color: color-mix(in oklab, var(--accent) 40%, var(--border)); }
+.fare-journey-after .fare-journey-heading h3, .fare-journey-after .fare-journey-marker, .fare-journey-complete { color: var(--accent); }
+.fare-journey-after .fare-journey-marker { border-color: color-mix(in oklab, var(--accent) 40%, var(--border)); }
+.fare-journey-after .fare-journey-steps li:not(:last-child)::before { background: color-mix(in oklab, var(--accent) 35%, var(--border)); }
+.fare-page .fare-journey-loop { display: flex; align-items: flex-start; gap: 0.6rem; margin: 0.75rem 0 0; color: var(--muted); font-size: 0.875rem !important; line-height: 1.65 !important; }
+.fare-journey-loop svg { flex-shrink: 0; margin-top: 0.2rem; }
+@media (max-width: 599px) {
+  .fare-journey-grid { grid-template-columns: minmax(0, 1fr); }
+  .fare-flow ol { flex-direction: column; }
+  .fare-flow li { flex-basis: auto; min-height: 3.5rem; }
+  .fare-flow-arrow { inset-inline-end: auto; inset-block-start: auto; bottom: -1.45rem; margin: 0; transform: rotate(90deg); }
+  .fare-page[dir="rtl"] .fare-flow-arrow { transform: rotate(-90deg); }
+}

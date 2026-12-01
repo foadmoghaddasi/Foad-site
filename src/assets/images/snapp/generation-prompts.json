@@ -1,0 +1,18 @@
+{
+  "generator": "Built-in ImageGen tool",
+  "purpose": "Temporary conceptual illustrations, not product screenshots or research evidence",
+  "prompts": [
+    [
+      "linkedin",
+      "Use case: stylized-concept. Asset type: temporary editorial illustration for an existing bilingual Persian/English UX case study website. Generate ONE polished landscape 4:3 image. Style: restrained, premium 3D editorial still life, matte sculptural shapes mixed with subtle frosted glass, dark navy backdrop (#0b1220), cobalt blue, periwinkle (#7596ff) and a little soft violet, gentle studio rim lighting, fine grain, substantial negative space, crisp large forms, no busy detail. This is a conceptual illustration, never a product screenshot. No text, letters, numbers, logos, watermarks, app interfaces, screen mockups, user profiles, statistics, or realistic social-media comments. Subject: the idea of a personal observation starting a thoughtful conversation. Three sculptural blank speech bubbles, one larger frosted blue form and two smaller violet forms, arranged in a balanced floating composition, connected by one subtle curved light filament. Speech bubbles are solid abstract objects with NO writing and NO rows that could be mistaken for an actual post or comments. Centered composition. Render as an elegant editorial illustration."
+    ],
+    [
+      "proposed",
+      "Use case: stylized-concept. Asset type: temporary editorial illustration for an existing bilingual Persian/English UX case study website. Generate ONE polished landscape 4:3 image. Style: restrained, premium 3D editorial still life, matte sculptural shapes mixed with subtle frosted glass, dark navy backdrop (#0b1220), cobalt blue, periwinkle (#7596ff) and a little soft violet, gentle studio rim lighting, fine grain, substantial negative space, crisp large forms, no busy detail. This is a conceptual illustration, never a product screenshot. No text, letters, numbers, logos, watermarks, app interfaces, screen mockups, user profiles, statistics, or realistic social-media comments. Subject: clarity at a moment of decision. An abstract frosted-glass doorway with a short luminous cobalt path passing cleanly through it, alongside one small solid speech-bubble sculpture suggesting a single useful sentence. A subtle fork behind the doorway converges into that single clear path. Balanced centered still life; strong, simple silhouette. No UI controls, no buttons, no actual redesign of any application. Render as an elegant editorial illustration."
+    ],
+    [
+      "updated",
+      "Use case: stylized-concept. Asset type: temporary editorial illustration for an existing bilingual Persian/English UX case study website. Generate ONE polished landscape 4:3 image. Style: restrained, premium 3D editorial still life, matte sculptural shapes mixed with subtle frosted glass, dark navy backdrop (#0b1220), cobalt blue, periwinkle (#7596ff) and a little soft violet, gentle studio rim lighting, fine grain, substantial negative space, crisp large forms, no busy detail. This is a conceptual illustration, never a product screenshot. No text, letters, numbers, logos, watermarks, app interfaces, screen mockups, user profiles, statistics, or realistic social-media comments. Subject: revisiting an earlier concern about air conditioning during a car ride, with a clearer explanation. A small stylized unbranded car sculpture, one simple frosted snowflake form above it to suggest air conditioning, and a softly illuminated blank speech bubble. Abstract studio still life, not an actual vehicle photo or any application screenshot. No brand logo, no notification text, no claim of product impact. Balanced centered composition. Render as an elegant editorial illustration."
+    ]
+  ]
+}

@@ -864,6 +864,19 @@ body {
   outline-offset: 2px;
 }
 
+.case-studies-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .case-studies-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .case-studies-grid > * { grid-column: span 2; }
+  .case-studies-grid > :nth-child(4) { grid-column: 2 / span 2; }
+  .case-studies-grid > :nth-child(5) { grid-column: 4 / span 2; }
+}
+
 .case-study-card {
   position: relative;
   isolation: isolate;

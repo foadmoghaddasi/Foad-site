@@ -5,6 +5,7 @@ import { Avatar } from "@heroui/react/avatar";
 import { Surface } from "@heroui/react/surface";
 import { ArrowCircleDown, DocumentDownload } from "iconsax-react";
 import Cards from "../components/Cards";
+import CaseStudies from "../components/CaseStudies";
 import Navbar from "../components/Navbar";
 import About from "../components/About";
 import Reveal from "../components/Reveal";
@@ -268,10 +269,6 @@ const Home = () => {
           delay={220}
           className="case-studies-control relative flex flex-col items-center mt-50 md:mt-24 lg:mt-24 2xl:mt-[150px] z-10"
         >
-          <h2 className="text-muted text-lg md:text-xl font-[200] md:font-semibold mb-4">
-            {isFa ? "کیس‌استادی‌ها" : "Case Studies"}
-          </h2>
-
           {/* دکمه اسکرول */}
           <Button
             isIconOnly
@@ -286,13 +283,12 @@ const Home = () => {
         </Reveal>
       </Surface>
 
+      <div ref={cardsRef} className="scroll-mt-24">
+        <CaseStudies />
+      </div>
       <DailyDesignChallenge />
       <About />
-
-      {/* سکشن کارت‌ها */}
-      <div ref={cardsRef}>
-        <Cards />
-      </div>
+      <Cards />
     </div>
   );
 };

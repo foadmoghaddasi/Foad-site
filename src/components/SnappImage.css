@@ -1,0 +1,37 @@
+.snapp-image { margin: 0; min-width: 0; }
+.snapp-image-frame {
+  display: grid;
+  overflow: hidden;
+  min-height: 20rem;
+  border: 1px solid var(--border);
+  border-radius: 1.5rem;
+  background: var(--surface);
+}
+.snapp-image picture { display: block; }
+.snapp-image img { display: block; width: 100%; height: auto; }
+.snapp-image-compact { width: min(100%, 20rem, 44svh); margin-inline: auto; }
+.snapp-image-compact .snapp-image-frame { min-height: 0; border-radius: 1rem; }
+.snapp-image-placeholder {
+  display: flex;
+  min-height: inherit;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 2rem 1.25rem;
+  text-align: center;
+  color: var(--muted);
+  background: radial-gradient(ellipse at center, color-mix(in oklab, #7596ff 7%, transparent), transparent 75%);
+}
+.snapp-image-placeholder span { color: var(--foreground); font-size: 1rem; }
+.snapp-image-placeholder small { font-size: 0.875rem; }
+.snapp-image figcaption { margin-top: 0.75rem; color: var(--muted); font-size: 0.875rem; line-height: 1.65; }
+.snapp-image.snapp-image-temporary .snapp-image-frame { min-height: 0; }
+.snapp-image-temporary-label { display: block; margin-bottom: 0.25rem; color: var(--foreground); font-weight: 500; }
+.snapp-image-thumbnail, .snapp-image-thumbnail .snapp-image-frame { height: 100%; }
+.snapp-image-thumbnail .snapp-image-frame { border: 0; border-radius: 0; background: #162035; }
+.snapp-image-thumbnail picture, .snapp-image-thumbnail img { width: 100%; height: 100%; }
+.snapp-image-thumbnail img { object-fit: cover; object-position: center; }
+.snapp-image-thumbnail .snapp-image-placeholder { padding-top: 7rem; padding-bottom: 5rem; color: #b2c4e5; }
+.snapp-image-thumbnail .snapp-image-placeholder span { color: white; }
+@media (max-width: 600px) { .snapp-image-frame { min-height: 16rem; } }
