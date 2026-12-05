@@ -1103,5 +1103,60 @@
       "fa": "ابتدا وضعیت هر وسیله را شفاف کنید: موجود، موقتاً نگه‌داشته‌شده، برداشته‌شده یا نیازمند مرتب‌سازی. سپس تصمیم بگیرید کدام اطلاعات واقعاً برای اعتماد و انتخاب لازم است و کدام‌یک فقط بار اضافی ایجاد می‌کند.",
       "en": "Start by making each item’s state explicit: available, temporarily held, taken, or needing review. Then decide which information is genuinely needed for trust and choice, and which details would only add burden."
     }
+  },
+  {
+    "date": "2026-11-28",
+    "difficulty": {
+      "fa": "متوسط",
+      "en": "Intermediate"
+    },
+    "timebox": {
+      "fa": "۷۵ تا ۹۰ دقیقه",
+      "en": "75–90 minutes"
+    },
+    "category": {
+      "fa": "طراحی خدمات و دسترس‌پذیری",
+      "en": "Service Design & Accessibility"
+    },
+    "title": {
+      "fa": "پیدا کردن سرویس بهداشتی مناسب در یک مکان عمومی",
+      "en": "Finding the Right Public Restroom"
+    },
+    "scenario": {
+      "fa": "یک مرکز فرهنگی بزرگ چند سرویس بهداشتی دارد: برخی نزدیک ورودی، برخی در طبقات دیگر، و بعضی دارای امکاناتی مانند کابین بزرگ‌تر، میز تعویض پوشک یا فضای آرام‌تر هستند. بازدیدکنندگان اکنون فقط با تابلوهای پراکنده و اطلاعات ناقص روبه‌رو می‌شوند و گاهی پس از رسیدن متوجه می‌شوند سرویس موردنیازشان در دسترس نیست. مرکز می‌خواهد بدون اجبار به نصب اپلیکیشن، پیدا کردن گزینهٔ مناسب را ساده‌تر کند.",
+      "en": "A large cultural center has several restrooms: some near the entrance, others on different floors, and some with features such as larger stalls, changing tables, or a quieter setting. Visitors currently rely on scattered signs and incomplete information, sometimes discovering only after arriving that a restroom does not meet their needs. The center wants to make the right option easier to find without requiring an app."
+    },
+    "challenge": {
+      "fa": "یک تجربهٔ ساده و فراگیر طراحی کنید که به بازدیدکننده کمک کند سرویس بهداشتی مناسب را بر اساس امکانات، وضعیت فعلی و مسیر دسترسی پیدا کند. راهکار شما باید برای فردی که عجله دارد، فردی با نیاز حرکتی یا حسی متفاوت، و کسی که زبان اصلی تابلوها را نمی‌داند قابل استفاده باشد.",
+      "en": "Design a simple, inclusive experience that helps visitors find a suitable restroom based on available features, current status, and route. Your solution should work for someone in a hurry, someone with different mobility or sensory needs, and someone who does not speak the primary language used on the signs."
+    },
+    "constraints": {
+      "fa": [
+        "راهکار باید در فضای فیزیکی مرکز و بدون نصب اپلیکیشن قابل استفاده باشد.",
+        "حداکثر چهار ویژگی قابل فیلتر یا مقایسه تعریف کنید و از فرض‌های پزشکی دربارهٔ کاربران پرهیز کنید.",
+        "اطلاعاتی مانند بسته‌بودن موقت، طبقه، فاصلهٔ تقریبی و دسترسی با آسانسور را به‌وضوح نمایش دهید."
+      ],
+      "en": [
+        "The solution must work in the physical venue without requiring an app installation.",
+        "Define no more than four features that people can filter or compare, and avoid making medical assumptions about users.",
+        "Clearly communicate details such as temporary closure, floor, approximate distance, and elevator access."
+      ]
+    },
+    "deliverables": {
+      "fa": [
+        "یک نقشهٔ کوتاه از جریان تجربه، از لحظهٔ نیاز تا رسیدن به سرویس انتخاب‌شده.",
+        "دو طرح صفحه یا تابلوی اصلی، مانند نقطهٔ راهنما و تابلوهای مسیر، با متن و سلسله‌مراتب بصری مشخص.",
+        "سه تصمیم طراحی را توضیح دهید و بگویید چگونه بازخورد یا تغییر وضعیت سرویس‌ها را مدیریت می‌کنید."
+      ],
+      "en": [
+        "A concise experience flow from recognizing the need to reaching the selected restroom.",
+        "Two key screen or sign designs, such as a starting information point and directional signs, with clear copy and visual hierarchy.",
+        "Explain three design decisions and how feedback or changing restroom status would be handled."
+      ]
+    },
+    "hint": {
+      "fa": "از خودتان بپرسید بازدیدکننده دقیقاً چه تصمیمی باید بگیرد؛ سپس فقط اطلاعاتی را نمایش دهید که به همان تصمیم کمک می‌کنند. نشانه‌های بصری را با متن واضح، کنتراست مناسب و واژه‌هایی که به رنگ وابسته نیستند همراه کنید.",
+      "en": "Ask what decision the visitor actually needs to make, then show only the information that supports it. Pair visual cues with clear text, adequate contrast, and labels that do not depend on color alone."
+    }
   }
 ]

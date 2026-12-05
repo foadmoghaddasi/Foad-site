@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "difficulty": {
     "fa": "متوسط",
     "en": "Intermediate"
@@ -9,47 +9,47 @@
     "en": "75–90 minutes"
   },
   "category": {
-    "fa": "طراحی خدمات و دسترس‌پذیری",
-    "en": "Service Design & Accessibility"
+    "fa": "معماری اطلاعات و دسترس‌پذیری",
+    "en": "Information Architecture & Accessibility"
   },
   "title": {
-    "fa": "پیدا کردن سرویس بهداشتی مناسب در یک مکان عمومی",
-    "en": "Finding the Right Public Restroom"
+    "fa": "فهمیدن مسیر جایگزین هنگام بسته‌شدن موقت خیابان",
+    "en": "Understanding a Temporary Street Closure"
   },
   "scenario": {
-    "fa": "یک مرکز فرهنگی بزرگ چند سرویس بهداشتی دارد: برخی نزدیک ورودی، برخی در طبقات دیگر، و بعضی دارای امکاناتی مانند کابین بزرگ‌تر، میز تعویض پوشک یا فضای آرام‌تر هستند. بازدیدکنندگان اکنون فقط با تابلوهای پراکنده و اطلاعات ناقص روبه‌رو می‌شوند و گاهی پس از رسیدن متوجه می‌شوند سرویس موردنیازشان در دسترس نیست. مرکز می‌خواهد بدون اجبار به نصب اپلیکیشن، پیدا کردن گزینهٔ مناسب را ساده‌تر کند.",
-    "en": "A large cultural center has several restrooms: some near the entrance, others on different floors, and some with features such as larger stalls, changing tables, or a quieter setting. Visitors currently rely on scattered signs and incomplete information, sometimes discovering only after arriving that a restroom does not meet their needs. The center wants to make the right option easier to find without requiring an app."
+    "fa": "شهرداری گاهی برای برگزاری رویداد، تعمیرات یا جابه‌جایی تجهیزات، بخشی از یک خیابان را برای چند ساعت می‌بندد. اطلاع‌رسانی فعلی بین تابلوهای خیابانی، وب‌سایت و پیام‌های محلی پراکنده است و همیشه مشخص نمی‌کند بسته‌شدن دقیقاً کجاست، از چه زمانی شروع می‌شود، چه زمانی پایان می‌یابد و افراد پیاده، دوچرخه‌سوار یا کاربران ویلچر از کدام مسیر جایگزین استفاده کنند.",
+    "en": "A city occasionally closes part of a street for a few hours during an event, maintenance work, or equipment move. Current notices are spread across street signs, a website, and local messages, and often fail to make clear exactly what is closed, when it starts and ends, or which alternative route works for people walking, cycling, or using a wheelchair."
   },
   "challenge": {
-    "fa": "یک تجربهٔ ساده و فراگیر طراحی کنید که به بازدیدکننده کمک کند سرویس بهداشتی مناسب را بر اساس امکانات، وضعیت فعلی و مسیر دسترسی پیدا کند. راهکار شما باید برای فردی که عجله دارد، فردی با نیاز حرکتی یا حسی متفاوت، و کسی که زبان اصلی تابلوها را نمی‌داند قابل استفاده باشد.",
-    "en": "Design a simple, inclusive experience that helps visitors find a suitable restroom based on available features, current status, and route. Your solution should work for someone in a hurry, someone with different mobility or sensory needs, and someone who does not speak the primary language used on the signs."
+    "fa": "یک تجربهٔ اطلاع‌رسانی طراحی کنید که به افراد کمک کند در کمتر از یک دقیقه بفهمند آیا بسته‌شدن موقت روی مسیرشان اثر می‌گذارد و در صورت نیاز، مسیر جایگزین مناسبی پیدا کنند. راهکار شما باید برای صفحهٔ موبایل و یک نسخهٔ قابل چاپ یا تابلوی عمومی قابل استفاده باشد؛ بدون نیاز به ورود به حساب کاربری یا نصب اپلیکیشن.",
+    "en": "Design an information experience that helps people understand in under a minute whether a temporary closure affects their trip and, if needed, find a suitable alternative route. Your solution should work on a mobile page and as a printable notice or public sign, without requiring an account or app installation."
   },
   "constraints": {
     "fa": [
-      "راهکار باید در فضای فیزیکی مرکز و بدون نصب اپلیکیشن قابل استفاده باشد.",
-      "حداکثر چهار ویژگی قابل فیلتر یا مقایسه تعریف کنید و از فرض‌های پزشکی دربارهٔ کاربران پرهیز کنید.",
-      "اطلاعاتی مانند بسته‌بودن موقت، طبقه، فاصلهٔ تقریبی و دسترسی با آسانسور را به‌وضوح نمایش دهید."
+      "اطلاعات باید بر اساس مکان، بازهٔ زمانی و نوع جابه‌جایی قابل فهم باشد؛ از نقشهٔ تنها استفاده نکنید.",
+      "مسیرهای جایگزین را برای پیاده‌روی، دوچرخه و ویلچر در نظر بگیرید و محدودیت‌های هر مسیر را شفاف بنویسید.",
+      "از رنگ به‌تنهایی برای انتقال وضعیت استفاده نکنید و متن را برای خواندن سریع، ساده و قابل ترجمه نگه دارید."
     ],
     "en": [
-      "The solution must work in the physical venue without requiring an app installation.",
-      "Define no more than four features that people can filter or compare, and avoid making medical assumptions about users.",
-      "Clearly communicate details such as temporary closure, floor, approximate distance, and elevator access."
+      "Make the information understandable through location, time window, and travel mode; do not rely on a map alone.",
+      "Account for walking, cycling, and wheelchair routes, and clearly state each route’s limitations.",
+      "Do not use color as the only way to communicate status; keep the copy brief, plain, and easy to translate."
     ]
   },
   "deliverables": {
     "fa": [
-      "یک نقشهٔ کوتاه از جریان تجربه، از لحظهٔ نیاز تا رسیدن به سرویس انتخاب‌شده.",
-      "دو طرح صفحه یا تابلوی اصلی، مانند نقطهٔ راهنما و تابلوهای مسیر، با متن و سلسله‌مراتب بصری مشخص.",
-      "سه تصمیم طراحی را توضیح دهید و بگویید چگونه بازخورد یا تغییر وضعیت سرویس‌ها را مدیریت می‌کنید."
+      "یک جریان کوتاه از ورود کاربر تا پیدا کردن مسیر جایگزین، با ذکر تصمیم‌های اصلی.",
+      "یک طرح اولیه برای صفحهٔ موبایل و یک نسخهٔ مناسب چاپ یا تابلو.",
+      "سه قانون محتوایی یا حالت خطا، مانند تغییر زمان پایان، نبود مسیر جایگزین یا نامشخص‌بودن وضعیت خیابان."
     ],
     "en": [
-      "A concise experience flow from recognizing the need to reaching the selected restroom.",
-      "Two key screen or sign designs, such as a starting information point and directional signs, with clear copy and visual hierarchy.",
-      "Explain three design decisions and how feedback or changing restroom status would be handled."
+      "A short flow from entry to finding an alternative route, showing the key decisions.",
+      "A low-fidelity mobile screen and a printable or public-sign version.",
+      "Three content rules or edge states, such as an extended end time, no suitable alternative, or an uncertain street status."
     ]
   },
   "hint": {
-    "fa": "از خودتان بپرسید بازدیدکننده دقیقاً چه تصمیمی باید بگیرد؛ سپس فقط اطلاعاتی را نمایش دهید که به همان تصمیم کمک می‌کنند. نشانه‌های بصری را با متن واضح، کنتراست مناسب و واژه‌هایی که به رنگ وابسته نیستند همراه کنید.",
-    "en": "Ask what decision the visitor actually needs to make, then show only the information that supports it. Pair visual cues with clear text, adequate contrast, and labels that do not depend on color alone."
+    "fa": "به جای شروع با نقشه، ابتدا به سه پرسش پاسخ دهید: کجا؟ چه زمانی؟ با چه روشی جابه‌جا می‌شوم؟ سپس فقط جزئیاتی را نشان دهید که به تصمیم بعدی کمک می‌کنند.",
+    "en": "Instead of starting with a map, answer three questions first: where, when, and how am I traveling? Then show only the details needed for the next decision."
   }
 }
