@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-12",
   "difficulty": {
     "fa": "متوسط",
     "en": "Intermediate"
@@ -9,47 +9,47 @@
     "en": "75–90 minutes"
   },
   "category": {
-    "fa": "معماری اطلاعات و دسترس‌پذیری",
-    "en": "Information Architecture & Accessibility"
+    "fa": "طراحی خدمات و تصمیم‌گیری محصول",
+    "en": "Service design and product decision-making"
   },
   "title": {
-    "fa": "فهمیدن مسیر جایگزین هنگام بسته‌شدن موقت خیابان",
-    "en": "Understanding a Temporary Street Closure"
+    "fa": "پیدا کردن فرصت داوطلبی متناسب با توان و زمان",
+    "en": "Finding a Volunteer Shift That Fits"
   },
   "scenario": {
-    "fa": "شهرداری گاهی برای برگزاری رویداد، تعمیرات یا جابه‌جایی تجهیزات، بخشی از یک خیابان را برای چند ساعت می‌بندد. اطلاع‌رسانی فعلی بین تابلوهای خیابانی، وب‌سایت و پیام‌های محلی پراکنده است و همیشه مشخص نمی‌کند بسته‌شدن دقیقاً کجاست، از چه زمانی شروع می‌شود، چه زمانی پایان می‌یابد و افراد پیاده، دوچرخه‌سوار یا کاربران ویلچر از کدام مسیر جایگزین استفاده کنند.",
-    "en": "A city occasionally closes part of a street for a few hours during an event, maintenance work, or equipment move. Current notices are spread across street signs, a website, and local messages, and often fail to make clear exactly what is closed, when it starts and ends, or which alternative route works for people walking, cycling, or using a wheelchair."
+    "fa": "یک مرکز محلی هر هفته برای کارهایی مثل بسته‌بندی کمک‌های اهدایی، همراهی در برنامه‌های محله و مراقبت از فضای سبز، داوطلب می‌پذیرد. اطلاعات فرصت‌ها در چند کانال مختلف منتشر می‌شود و افراد معمولاً نمی‌دانند هر کار چقدر زمان، جابه‌جایی، تعامل اجتماعی یا فعالیت بدنی نیاز دارد. بعضی داوطلبان هم پس از ثبت‌نام متوجه می‌شوند که شرایط فرصت انتخاب‌شده با نیازها یا برنامه‌شان سازگار نیست.",
+    "en": "A neighborhood center relies on volunteers for weekly activities such as packing donated goods, supporting community events, and caring for shared green spaces. Opportunities are posted across several channels, and people often cannot tell how much time, travel, social interaction, or physical activity each task involves. Some volunteers only discover after signing up that the shift does not fit their schedule or needs."
   },
   "challenge": {
-    "fa": "یک تجربهٔ اطلاع‌رسانی طراحی کنید که به افراد کمک کند در کمتر از یک دقیقه بفهمند آیا بسته‌شدن موقت روی مسیرشان اثر می‌گذارد و در صورت نیاز، مسیر جایگزین مناسبی پیدا کنند. راهکار شما باید برای صفحهٔ موبایل و یک نسخهٔ قابل چاپ یا تابلوی عمومی قابل استفاده باشد؛ بدون نیاز به ورود به حساب کاربری یا نصب اپلیکیشن.",
-    "en": "Design an information experience that helps people understand in under a minute whether a temporary closure affects their trip and, if needed, find a suitable alternative route. Your solution should work on a mobile page and as a printable notice or public sign, without requiring an account or app installation."
+    "fa": "تجربه‌ای طراحی کنید که به افراد کمک کند فرصت‌های داوطلبی را با آگاهی مقایسه کنند، گزینه‌ای مناسب انتخاب کنند و بدون تعهد مبهم ثبت‌نام خود را کامل کنند. روی ساختار اطلاعات، نمایش نیازمندی‌ها و مدیریت تغییر یا لغو حضور تمرکز کنید؛ نه بر ساخت یک پلتفرم کامل.",
+    "en": "Design an experience that helps people compare volunteer opportunities with confidence, choose a suitable option, and complete a signup without unclear commitments. Focus on information structure, communicating requirements, and handling changes or cancellations—not on building a complete platform."
   },
   "constraints": {
     "fa": [
-      "اطلاعات باید بر اساس مکان، بازهٔ زمانی و نوع جابه‌جایی قابل فهم باشد؛ از نقشهٔ تنها استفاده نکنید.",
-      "مسیرهای جایگزین را برای پیاده‌روی، دوچرخه و ویلچر در نظر بگیرید و محدودیت‌های هر مسیر را شفاف بنویسید.",
-      "از رنگ به‌تنهایی برای انتقال وضعیت استفاده نکنید و متن را برای خواندن سریع، ساده و قابل ترجمه نگه دارید."
+      "برای هر فرصت، زمان شروع و پایان، محل یا نیاز به جابه‌جایی، سطح فعالیت بدنی، میزان تعامل اجتماعی و کارهای اصلی را شفاف نمایش دهید.",
+      "کاربر باید بتواند بدون ساخت حساب کار خود را شروع کند و پیش از ثبت‌نام نهایی، خلاصهٔ تعهد خود را ببیند.",
+      "حداقل یک مسیر برای تغییر زمان یا لغو حضور طراحی کنید؛ بدون سرزنش کاربر و بدون ایجاد مانع غیرضروری برای بازگشت."
     ],
     "en": [
-      "Make the information understandable through location, time window, and travel mode; do not rely on a map alone.",
-      "Account for walking, cycling, and wheelchair routes, and clearly state each route’s limitations.",
-      "Do not use color as the only way to communicate status; keep the copy brief, plain, and easy to translate."
+      "Clearly show each opportunity’s start and end time, location or travel needs, level of physical activity, amount of social interaction, and main tasks.",
+      "Let people begin without creating an account and review a summary of their commitment before finalizing signup.",
+      "Design at least one path for changing or canceling a shift without blaming the user or creating unnecessary barriers to return."
     ]
   },
   "deliverables": {
     "fa": [
-      "یک جریان کوتاه از ورود کاربر تا پیدا کردن مسیر جایگزین، با ذکر تصمیم‌های اصلی.",
-      "یک طرح اولیه برای صفحهٔ موبایل و یک نسخهٔ مناسب چاپ یا تابلو.",
-      "سه قانون محتوایی یا حالت خطا، مانند تغییر زمان پایان، نبود مسیر جایگزین یا نامشخص‌بودن وضعیت خیابان."
+      "یک جریان کار یا استوری‌بورد ۵ تا ۷ مرحله‌ای از جست‌وجو تا ثبت‌نام یا لغو حضور.",
+      "دو یا سه صفحهٔ اصلی با وایرفریم کم‌جزئیات، شامل فهرست فرصت‌ها و صفحهٔ جزئیات یک فرصت.",
+      "فهرستی کوتاه از تصمیم‌های طراحی، فرضیات و دو معیار برای سنجش موفقیت."
     ],
     "en": [
-      "A short flow from entry to finding an alternative route, showing the key decisions.",
-      "A low-fidelity mobile screen and a printable or public-sign version.",
-      "Three content rules or edge states, such as an extended end time, no suitable alternative, or an uncertain street status."
+      "A 5–7 step flow or storyboard from discovering an opportunity through signup or cancellation.",
+      "Two or three low-fidelity wireframes, including the opportunity list and one opportunity-details screen.",
+      "A short list of design decisions and assumptions, plus two success measures."
     ]
   },
   "hint": {
-    "fa": "به جای شروع با نقشه، ابتدا به سه پرسش پاسخ دهید: کجا؟ چه زمانی؟ با چه روشی جابه‌جا می‌شوم؟ سپس فقط جزئیاتی را نشان دهید که به تصمیم بعدی کمک می‌کنند.",
-    "en": "Instead of starting with a map, answer three questions first: where, when, and how am I traveling? Then show only the details needed for the next decision."
+    "fa": "به جای برچسب‌های کلی مثل «آسان» یا «مناسب همه»، ویژگی‌های قابل پیش‌بینی کار را توصیف کنید. اگر اطلاعاتی نامطمئن است، راهی برای پرسیدن یا اعلام محدودیت پیش از ثبت‌نام در نظر بگیرید.",
+    "en": "Instead of vague labels such as “easy” or “suitable for everyone,” describe the work in predictable, concrete terms. If any information is uncertain, provide a way to ask or flag a limitation before signup."
   }
 }

@@ -1158,5 +1158,60 @@
       "fa": "از خودتان بپرسید بازدیدکننده دقیقاً چه تصمیمی باید بگیرد؛ سپس فقط اطلاعاتی را نمایش دهید که به همان تصمیم کمک می‌کنند. نشانه‌های بصری را با متن واضح، کنتراست مناسب و واژه‌هایی که به رنگ وابسته نیستند همراه کنید.",
       "en": "Ask what decision the visitor actually needs to make, then show only the information that supports it. Pair visual cues with clear text, adequate contrast, and labels that do not depend on color alone."
     }
+  },
+  {
+    "date": "2026-12-05",
+    "difficulty": {
+      "fa": "متوسط",
+      "en": "Intermediate"
+    },
+    "timebox": {
+      "fa": "۷۵ تا ۹۰ دقیقه",
+      "en": "75–90 minutes"
+    },
+    "category": {
+      "fa": "معماری اطلاعات و دسترس‌پذیری",
+      "en": "Information Architecture & Accessibility"
+    },
+    "title": {
+      "fa": "فهمیدن مسیر جایگزین هنگام بسته‌شدن موقت خیابان",
+      "en": "Understanding a Temporary Street Closure"
+    },
+    "scenario": {
+      "fa": "شهرداری گاهی برای برگزاری رویداد، تعمیرات یا جابه‌جایی تجهیزات، بخشی از یک خیابان را برای چند ساعت می‌بندد. اطلاع‌رسانی فعلی بین تابلوهای خیابانی، وب‌سایت و پیام‌های محلی پراکنده است و همیشه مشخص نمی‌کند بسته‌شدن دقیقاً کجاست، از چه زمانی شروع می‌شود، چه زمانی پایان می‌یابد و افراد پیاده، دوچرخه‌سوار یا کاربران ویلچر از کدام مسیر جایگزین استفاده کنند.",
+      "en": "A city occasionally closes part of a street for a few hours during an event, maintenance work, or equipment move. Current notices are spread across street signs, a website, and local messages, and often fail to make clear exactly what is closed, when it starts and ends, or which alternative route works for people walking, cycling, or using a wheelchair."
+    },
+    "challenge": {
+      "fa": "یک تجربهٔ اطلاع‌رسانی طراحی کنید که به افراد کمک کند در کمتر از یک دقیقه بفهمند آیا بسته‌شدن موقت روی مسیرشان اثر می‌گذارد و در صورت نیاز، مسیر جایگزین مناسبی پیدا کنند. راهکار شما باید برای صفحهٔ موبایل و یک نسخهٔ قابل چاپ یا تابلوی عمومی قابل استفاده باشد؛ بدون نیاز به ورود به حساب کاربری یا نصب اپلیکیشن.",
+      "en": "Design an information experience that helps people understand in under a minute whether a temporary closure affects their trip and, if needed, find a suitable alternative route. Your solution should work on a mobile page and as a printable notice or public sign, without requiring an account or app installation."
+    },
+    "constraints": {
+      "fa": [
+        "اطلاعات باید بر اساس مکان، بازهٔ زمانی و نوع جابه‌جایی قابل فهم باشد؛ از نقشهٔ تنها استفاده نکنید.",
+        "مسیرهای جایگزین را برای پیاده‌روی، دوچرخه و ویلچر در نظر بگیرید و محدودیت‌های هر مسیر را شفاف بنویسید.",
+        "از رنگ به‌تنهایی برای انتقال وضعیت استفاده نکنید و متن را برای خواندن سریع، ساده و قابل ترجمه نگه دارید."
+      ],
+      "en": [
+        "Make the information understandable through location, time window, and travel mode; do not rely on a map alone.",
+        "Account for walking, cycling, and wheelchair routes, and clearly state each route’s limitations.",
+        "Do not use color as the only way to communicate status; keep the copy brief, plain, and easy to translate."
+      ]
+    },
+    "deliverables": {
+      "fa": [
+        "یک جریان کوتاه از ورود کاربر تا پیدا کردن مسیر جایگزین، با ذکر تصمیم‌های اصلی.",
+        "یک طرح اولیه برای صفحهٔ موبایل و یک نسخهٔ مناسب چاپ یا تابلو.",
+        "سه قانون محتوایی یا حالت خطا، مانند تغییر زمان پایان، نبود مسیر جایگزین یا نامشخص‌بودن وضعیت خیابان."
+      ],
+      "en": [
+        "A short flow from entry to finding an alternative route, showing the key decisions.",
+        "A low-fidelity mobile screen and a printable or public-sign version.",
+        "Three content rules or edge states, such as an extended end time, no suitable alternative, or an uncertain street status."
+      ]
+    },
+    "hint": {
+      "fa": "به جای شروع با نقشه، ابتدا به سه پرسش پاسخ دهید: کجا؟ چه زمانی؟ با چه روشی جابه‌جا می‌شوم؟ سپس فقط جزئیاتی را نشان دهید که به تصمیم بعدی کمک می‌کنند.",
+      "en": "Instead of starting with a map, answer three questions first: where, when, and how am I traveling? Then show only the details needed for the next decision."
+    }
   }
 ]
