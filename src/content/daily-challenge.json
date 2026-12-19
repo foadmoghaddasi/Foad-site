@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-19",
   "difficulty": {
     "fa": "متوسط",
     "en": "Intermediate"
   },
   "timebox": {
-    "fa": "۷۵ تا ۹۰ دقیقه",
-    "en": "75–90 minutes"
+    "fa": "۹۰ دقیقه",
+    "en": "90 minutes"
   },
   "category": {
-    "fa": "طراحی خدمات و تصمیم‌گیری محصول",
-    "en": "Service design and product decision-making"
+    "fa": "طراحی خدمت و مدیریت حالت‌های استثنا",
+    "en": "Service design and exception handling"
   },
   "title": {
-    "fa": "پیدا کردن فرصت داوطلبی متناسب با توان و زمان",
-    "en": "Finding a Volunteer Shift That Fits"
+    "fa": "وقتی جای پارک دوچرخه‌های اشتراکی پر است",
+    "en": "When Every Bike Dock Is Full"
   },
   "scenario": {
-    "fa": "یک مرکز محلی هر هفته برای کارهایی مثل بسته‌بندی کمک‌های اهدایی، همراهی در برنامه‌های محله و مراقبت از فضای سبز، داوطلب می‌پذیرد. اطلاعات فرصت‌ها در چند کانال مختلف منتشر می‌شود و افراد معمولاً نمی‌دانند هر کار چقدر زمان، جابه‌جایی، تعامل اجتماعی یا فعالیت بدنی نیاز دارد. بعضی داوطلبان هم پس از ثبت‌نام متوجه می‌شوند که شرایط فرصت انتخاب‌شده با نیازها یا برنامه‌شان سازگار نیست.",
-    "en": "A neighborhood center relies on volunteers for weekly activities such as packing donated goods, supporting community events, and caring for shared green spaces. Opportunities are posted across several channels, and people often cannot tell how much time, travel, social interaction, or physical activity each task involves. Some volunteers only discover after signing up that the shift does not fit their schedule or needs."
+    "fa": "یک سامانهٔ دوچرخهٔ اشتراکی در مرکز شهر محبوب شده است. کاربران می‌توانند دوچرخه را در ایستگاه‌های مشخص پس بدهند، اما در ساعت‌های شلوغ گاهی همهٔ جایگاه‌های مقصد پر هستند. در این وضعیت، بعضی افراد نمی‌دانند آیا سفرشان تمام شده، باید به ایستگاه دیگری بروند، یا هزینهٔ اضافی خواهند داشت. این مشکل برای افرادی که محدودیت حرکتی دارند، دوچرخهٔ باری استفاده می‌کنند، یا به اطلاعات لحظه‌ای روی تلفن همراه دسترسی ندارند، جدی‌تر است.",
+    "en": "A bike-share service has become popular in the city center. Riders can return bikes at designated stations, but during busy periods all the docks at a destination may be occupied. People are then unsure whether their trip is complete, whether they should continue to another station, or whether extra charges will apply. The problem is especially difficult for riders with mobility limitations, cargo bikes, or limited access to live information on a phone."
   },
   "challenge": {
-    "fa": "تجربه‌ای طراحی کنید که به افراد کمک کند فرصت‌های داوطلبی را با آگاهی مقایسه کنند، گزینه‌ای مناسب انتخاب کنند و بدون تعهد مبهم ثبت‌نام خود را کامل کنند. روی ساختار اطلاعات، نمایش نیازمندی‌ها و مدیریت تغییر یا لغو حضور تمرکز کنید؛ نه بر ساخت یک پلتفرم کامل.",
-    "en": "Design an experience that helps people compare volunteer opportunities with confidence, choose a suitable option, and complete a signup without unclear commitments. Focus on information structure, communicating requirements, and handling changes or cancellations—not on building a complete platform."
+    "fa": "تجربهٔ پایان سفر را برای زمانی طراحی کنید که ایستگاه انتخابی جای خالی ندارد. راهکاری پیشنهاد دهید که پیش از رسیدن، گزینه‌های مناسب را نشان دهد و در محل نیز با کمترین ابهام به کاربر کمک کند سفر را به‌درستی پایان دهد. مشخص کنید سیستم چگونه جایگاه‌های جایگزین، زمان و فاصلهٔ لازم، هزینه‌ها و راه تماس با پشتیبانی را توضیح می‌دهد؛ بدون اینکه کاربر را مجبور به ادامهٔ مسیر نامطمئن یا استفاده از یک کانال خاص کند.",
+    "en": "Design the end-of-trip experience for a rider whose chosen station has no available docks. Propose a solution that shows suitable options before arrival and helps the rider complete the return with minimal uncertainty on site. Define how the service communicates alternative docks, extra distance and time, possible charges, and support access—without forcing the rider into an uncertain detour or a single communication channel."
   },
   "constraints": {
     "fa": [
-      "برای هر فرصت، زمان شروع و پایان، محل یا نیاز به جابه‌جایی، سطح فعالیت بدنی، میزان تعامل اجتماعی و کارهای اصلی را شفاف نمایش دهید.",
-      "کاربر باید بتواند بدون ساخت حساب کار خود را شروع کند و پیش از ثبت‌نام نهایی، خلاصهٔ تعهد خود را ببیند.",
-      "حداقل یک مسیر برای تغییر زمان یا لغو حضور طراحی کنید؛ بدون سرزنش کاربر و بدون ایجاد مانع غیرضروری برای بازگشت."
+      "راهکار باید برای استفادهٔ بدون اپلیکیشن هم مسیر مشخصی داشته باشد؛ مثلاً از طریق نمایشگر ایستگاه، پیامک یا شمارهٔ تلفن گویا.",
+      "حداقل یک گزینهٔ قابل‌استفاده برای دوچرخهٔ باری و یک گزینهٔ مناسب برای کاربرانی با محدودیت حرکتی در نظر بگیرید.",
+      "وضعیت سفر، مهلت توقف و هر هزینهٔ احتمالی را شفاف بیان کنید؛ از پیام‌های مبهم یا سرزنش‌گر استفاده نکنید."
     ],
     "en": [
-      "Clearly show each opportunity’s start and end time, location or travel needs, level of physical activity, amount of social interaction, and main tasks.",
-      "Let people begin without creating an account and review a summary of their commitment before finalizing signup.",
-      "Design at least one path for changing or canceling a shift without blaming the user or creating unnecessary barriers to return."
+      "Include a clear path for people who are not using the app, such as station displays, text messages, or an automated phone line.",
+      "Account for at least one option that works for a cargo bike and one that works for riders with mobility limitations.",
+      "Make trip status, any grace period, and possible charges explicit; avoid vague or blaming language."
     ]
   },
   "deliverables": {
     "fa": [
-      "یک جریان کار یا استوری‌بورد ۵ تا ۷ مرحله‌ای از جست‌وجو تا ثبت‌نام یا لغو حضور.",
-      "دو یا سه صفحهٔ اصلی با وایرفریم کم‌جزئیات، شامل فهرست فرصت‌ها و صفحهٔ جزئیات یک فرصت.",
-      "فهرستی کوتاه از تصمیم‌های طراحی، فرضیات و دو معیار برای سنجش موفقیت."
+      "یک نقشهٔ جریان برای سه لحظه: پیش از رسیدن، رسیدن به ایستگاه پر، و پایان موفق سفر.",
+      "دو صفحه یا وضعیت کلیدی با متن‌های واقعی و قابل‌خواندن، شامل یک حالت خطا یا نبود گزینهٔ مناسب.",
+      "سه تصمیم طراحی را همراه با دلیل، فرضیه و شاخصی برای سنجش موفقیت توضیح دهید."
     ],
     "en": [
-      "A 5–7 step flow or storyboard from discovering an opportunity through signup or cancellation.",
-      "Two or three low-fidelity wireframes, including the opportunity list and one opportunity-details screen.",
-      "A short list of design decisions and assumptions, plus two success measures."
+      "A flow map covering three moments: before arrival, reaching a full station, and successfully completing the return.",
+      "Two key screens or states with realistic, readable copy, including an error state or a case where no suitable option is available.",
+      "Explain three design decisions with their rationale, assumptions, and one success measure for each."
     ]
   },
   "hint": {
-    "fa": "به جای برچسب‌های کلی مثل «آسان» یا «مناسب همه»، ویژگی‌های قابل پیش‌بینی کار را توصیف کنید. اگر اطلاعاتی نامطمئن است، راهی برای پرسیدن یا اعلام محدودیت پیش از ثبت‌نام در نظر بگیرید.",
-    "en": "Instead of vague labels such as “easy” or “suitable for everyone,” describe the work in predictable, concrete terms. If any information is uncertain, provide a way to ask or flag a limitation before signup."
+    "fa": "به «پایان سفر» به‌عنوان یک وضعیت خدماتی فکر کنید، نه فقط یک دکمه. اول مشخص کنید چه چیزی برای کاربر باید قطعی شود: دوچرخه تحویل گرفته شده، هزینه متوقف شده و مسیر بعدی قابل‌اعتماد است.",
+    "en": "Treat “trip complete” as a service state, not just a button. First define what must be certain for the rider: the bike has been accepted, charging has stopped, and any next step is trustworthy."
   }
 }

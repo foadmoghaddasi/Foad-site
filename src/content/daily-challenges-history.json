@@ -1213,5 +1213,60 @@
       "fa": "به جای شروع با نقشه، ابتدا به سه پرسش پاسخ دهید: کجا؟ چه زمانی؟ با چه روشی جابه‌جا می‌شوم؟ سپس فقط جزئیاتی را نشان دهید که به تصمیم بعدی کمک می‌کنند.",
       "en": "Instead of starting with a map, answer three questions first: where, when, and how am I traveling? Then show only the details needed for the next decision."
     }
+  },
+  {
+    "date": "2026-12-12",
+    "difficulty": {
+      "fa": "متوسط",
+      "en": "Intermediate"
+    },
+    "timebox": {
+      "fa": "۷۵ تا ۹۰ دقیقه",
+      "en": "75–90 minutes"
+    },
+    "category": {
+      "fa": "طراحی خدمات و تصمیم‌گیری محصول",
+      "en": "Service design and product decision-making"
+    },
+    "title": {
+      "fa": "پیدا کردن فرصت داوطلبی متناسب با توان و زمان",
+      "en": "Finding a Volunteer Shift That Fits"
+    },
+    "scenario": {
+      "fa": "یک مرکز محلی هر هفته برای کارهایی مثل بسته‌بندی کمک‌های اهدایی، همراهی در برنامه‌های محله و مراقبت از فضای سبز، داوطلب می‌پذیرد. اطلاعات فرصت‌ها در چند کانال مختلف منتشر می‌شود و افراد معمولاً نمی‌دانند هر کار چقدر زمان، جابه‌جایی، تعامل اجتماعی یا فعالیت بدنی نیاز دارد. بعضی داوطلبان هم پس از ثبت‌نام متوجه می‌شوند که شرایط فرصت انتخاب‌شده با نیازها یا برنامه‌شان سازگار نیست.",
+      "en": "A neighborhood center relies on volunteers for weekly activities such as packing donated goods, supporting community events, and caring for shared green spaces. Opportunities are posted across several channels, and people often cannot tell how much time, travel, social interaction, or physical activity each task involves. Some volunteers only discover after signing up that the shift does not fit their schedule or needs."
+    },
+    "challenge": {
+      "fa": "تجربه‌ای طراحی کنید که به افراد کمک کند فرصت‌های داوطلبی را با آگاهی مقایسه کنند، گزینه‌ای مناسب انتخاب کنند و بدون تعهد مبهم ثبت‌نام خود را کامل کنند. روی ساختار اطلاعات، نمایش نیازمندی‌ها و مدیریت تغییر یا لغو حضور تمرکز کنید؛ نه بر ساخت یک پلتفرم کامل.",
+      "en": "Design an experience that helps people compare volunteer opportunities with confidence, choose a suitable option, and complete a signup without unclear commitments. Focus on information structure, communicating requirements, and handling changes or cancellations—not on building a complete platform."
+    },
+    "constraints": {
+      "fa": [
+        "برای هر فرصت، زمان شروع و پایان، محل یا نیاز به جابه‌جایی، سطح فعالیت بدنی، میزان تعامل اجتماعی و کارهای اصلی را شفاف نمایش دهید.",
+        "کاربر باید بتواند بدون ساخت حساب کار خود را شروع کند و پیش از ثبت‌نام نهایی، خلاصهٔ تعهد خود را ببیند.",
+        "حداقل یک مسیر برای تغییر زمان یا لغو حضور طراحی کنید؛ بدون سرزنش کاربر و بدون ایجاد مانع غیرضروری برای بازگشت."
+      ],
+      "en": [
+        "Clearly show each opportunity’s start and end time, location or travel needs, level of physical activity, amount of social interaction, and main tasks.",
+        "Let people begin without creating an account and review a summary of their commitment before finalizing signup.",
+        "Design at least one path for changing or canceling a shift without blaming the user or creating unnecessary barriers to return."
+      ]
+    },
+    "deliverables": {
+      "fa": [
+        "یک جریان کار یا استوری‌بورد ۵ تا ۷ مرحله‌ای از جست‌وجو تا ثبت‌نام یا لغو حضور.",
+        "دو یا سه صفحهٔ اصلی با وایرفریم کم‌جزئیات، شامل فهرست فرصت‌ها و صفحهٔ جزئیات یک فرصت.",
+        "فهرستی کوتاه از تصمیم‌های طراحی، فرضیات و دو معیار برای سنجش موفقیت."
+      ],
+      "en": [
+        "A 5–7 step flow or storyboard from discovering an opportunity through signup or cancellation.",
+        "Two or three low-fidelity wireframes, including the opportunity list and one opportunity-details screen.",
+        "A short list of design decisions and assumptions, plus two success measures."
+      ]
+    },
+    "hint": {
+      "fa": "به جای برچسب‌های کلی مثل «آسان» یا «مناسب همه»، ویژگی‌های قابل پیش‌بینی کار را توصیف کنید. اگر اطلاعاتی نامطمئن است، راهی برای پرسیدن یا اعلام محدودیت پیش از ثبت‌نام در نظر بگیرید.",
+      "en": "Instead of vague labels such as “easy” or “suitable for everyone,” describe the work in predictable, concrete terms. If any information is uncertain, provide a way to ask or flag a limitation before signup."
+    }
   }
 ]
