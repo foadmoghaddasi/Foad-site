@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-26",
   "difficulty": {
     "fa": "متوسط",
     "en": "Intermediate"
   },
   "timebox": {
-    "fa": "۹۰ دقیقه",
-    "en": "90 minutes"
+    "fa": "۷۵ تا ۹۰ دقیقه",
+    "en": "75–90 minutes"
   },
   "category": {
-    "fa": "طراحی خدمت و مدیریت حالت‌های استثنا",
-    "en": "Service design and exception handling"
+    "fa": "طراحی خدمات و دسترس‌پذیری",
+    "en": "Service Design & Accessibility"
   },
   "title": {
-    "fa": "وقتی جای پارک دوچرخه‌های اشتراکی پر است",
-    "en": "When Every Bike Dock Is Full"
+    "fa": "طراحی تجربه‌ای بهتر برای استفاده از ایستگاه‌های آب آشامیدنی",
+    "en": "Making Public Water Refill Stations Easier to Use"
   },
   "scenario": {
-    "fa": "یک سامانهٔ دوچرخهٔ اشتراکی در مرکز شهر محبوب شده است. کاربران می‌توانند دوچرخه را در ایستگاه‌های مشخص پس بدهند، اما در ساعت‌های شلوغ گاهی همهٔ جایگاه‌های مقصد پر هستند. در این وضعیت، بعضی افراد نمی‌دانند آیا سفرشان تمام شده، باید به ایستگاه دیگری بروند، یا هزینهٔ اضافی خواهند داشت. این مشکل برای افرادی که محدودیت حرکتی دارند، دوچرخهٔ باری استفاده می‌کنند، یا به اطلاعات لحظه‌ای روی تلفن همراه دسترسی ندارند، جدی‌تر است.",
-    "en": "A bike-share service has become popular in the city center. Riders can return bikes at designated stations, but during busy periods all the docks at a destination may be occupied. People are then unsure whether their trip is complete, whether they should continue to another station, or whether extra charges will apply. The problem is especially difficult for riders with mobility limitations, cargo bikes, or limited access to live information on a phone."
+    "fa": "شهرداری چند ایستگاه آب آشامیدنی در پارک‌ها و میدان‌های شهر نصب کرده است. بعضی افراد از وجود آن‌ها خبر ندارند، بعضی نمی‌دانند آیا ایستگاه فعال است یا برای پر کردن بطری مناسب است، و برخی کاربران به‌دلیل ارتفاع، شلوغی یا خوانا نبودن دستورالعمل‌ها نمی‌توانند به‌راحتی از آن استفاده کنند. تیم خدمات شهری می‌خواهد تجربهٔ پیدا کردن، استفاده و گزارش مشکل در این ایستگاه‌ها را بهبود دهد.",
+    "en": "A city has installed public drinking-water refill stations in parks and plazas. Some people do not know where the stations are, others cannot tell whether one is working or suitable for filling a bottle, and some face barriers caused by height, crowding, or unclear instructions. The civic-services team wants to improve the experience of finding a station, using it, and reporting a problem."
   },
   "challenge": {
-    "fa": "تجربهٔ پایان سفر را برای زمانی طراحی کنید که ایستگاه انتخابی جای خالی ندارد. راهکاری پیشنهاد دهید که پیش از رسیدن، گزینه‌های مناسب را نشان دهد و در محل نیز با کمترین ابهام به کاربر کمک کند سفر را به‌درستی پایان دهد. مشخص کنید سیستم چگونه جایگاه‌های جایگزین، زمان و فاصلهٔ لازم، هزینه‌ها و راه تماس با پشتیبانی را توضیح می‌دهد؛ بدون اینکه کاربر را مجبور به ادامهٔ مسیر نامطمئن یا استفاده از یک کانال خاص کند.",
-    "en": "Design the end-of-trip experience for a rider whose chosen station has no available docks. Propose a solution that shows suitable options before arrival and helps the rider complete the return with minimal uncertainty on site. Define how the service communicates alternative docks, extra distance and time, possible charges, and support access—without forcing the rider into an uncertain detour or a single communication channel."
+    "fa": "یک تجربهٔ یکپارچه برای استفاده از ایستگاه‌های آب طراحی کنید که از لحظهٔ پیدا کردن ایستگاه تا پایان استفاده و گزارش خرابی را پوشش دهد. می‌توانید روی یک وب‌صفحهٔ موبایلی، تابلو و علائم خود ایستگاه، یا ترکیبی از این نقاط تماس تمرکز کنید. نشان دهید چگونه نیازهای کاربران مختلف را بدون پیچیده‌کردن مسیر پشتیبانی می‌کنید.",
+    "en": "Design a connected experience that covers finding a water station, using it, and reporting a problem afterward. You may focus on a mobile web page, the station’s signage and controls, or a combination of touchpoints. Show how the experience supports different users without making the main path more complicated."
   },
   "constraints": {
     "fa": [
-      "راهکار باید برای استفادهٔ بدون اپلیکیشن هم مسیر مشخصی داشته باشد؛ مثلاً از طریق نمایشگر ایستگاه، پیامک یا شمارهٔ تلفن گویا.",
-      "حداقل یک گزینهٔ قابل‌استفاده برای دوچرخهٔ باری و یک گزینهٔ مناسب برای کاربرانی با محدودیت حرکتی در نظر بگیرید.",
-      "وضعیت سفر، مهلت توقف و هر هزینهٔ احتمالی را شفاف بیان کنید؛ از پیام‌های مبهم یا سرزنش‌گر استفاده نکنید."
+      "راهکار باید بدون نصب اپلیکیشن و بدون ساخت حساب کاربری قابل استفاده باشد.",
+      "حداقل سه نیاز یا شرایط متفاوت را در نظر بگیرید؛ برای مثال استفاده با ویلچر، پر کردن بطری بزرگ، یا ناآشنایی با محل.",
+      "اطلاعات وضعیت ایستگاه را با زبان ساده و نشانه‌های قابل‌فهم ارائه کنید و برای زمانی که ایستگاه خراب است یک مسیر جایگزین در نظر بگیرید."
     ],
     "en": [
-      "Include a clear path for people who are not using the app, such as station displays, text messages, or an automated phone line.",
-      "Account for at least one option that works for a cargo bike and one that works for riders with mobility limitations.",
-      "Make trip status, any grace period, and possible charges explicit; avoid vague or blaming language."
+      "The solution must work without an app download or account creation.",
+      "Address at least three different needs or conditions, such as wheelchair access, filling a large bottle, or unfamiliarity with the area.",
+      "Present station status in plain language and understandable signs, and include an alternative path when a station is out of service."
     ]
   },
   "deliverables": {
     "fa": [
-      "یک نقشهٔ جریان برای سه لحظه: پیش از رسیدن، رسیدن به ایستگاه پر، و پایان موفق سفر.",
-      "دو صفحه یا وضعیت کلیدی با متن‌های واقعی و قابل‌خواندن، شامل یک حالت خطا یا نبود گزینهٔ مناسب.",
-      "سه تصمیم طراحی را همراه با دلیل، فرضیه و شاخصی برای سنجش موفقیت توضیح دهید."
+      "یک جریان کار یا نقشهٔ سفر کوتاه از پیدا کردن ایستگاه تا پایان استفاده.",
+      "سه تا پنج فریم یا طرح اولیه برای نقاط تماس اصلی، همراه با متن‌های واقعی رابط یا تابلوها.",
+      "دو تصمیم طراحی را توضیح دهید و بنویسید چگونه آن‌ها را با یک آزمون سریع دسترس‌پذیری بررسی می‌کنید."
     ],
     "en": [
-      "A flow map covering three moments: before arrival, reaching a full station, and successfully completing the return.",
-      "Two key screens or states with realistic, readable copy, including an error state or a case where no suitable option is available.",
-      "Explain three design decisions with their rationale, assumptions, and one success measure for each."
+      "A short user flow or journey map from finding a station to completing the refill.",
+      "Three to five wireframes or sketches for the key touchpoints, including realistic interface or sign copy.",
+      "Explain two design decisions and how you would test them with a quick accessibility check."
     ]
   },
   "hint": {
-    "fa": "به «پایان سفر» به‌عنوان یک وضعیت خدماتی فکر کنید، نه فقط یک دکمه. اول مشخص کنید چه چیزی برای کاربر باید قطعی شود: دوچرخه تحویل گرفته شده، هزینه متوقف شده و مسیر بعدی قابل‌اعتماد است.",
-    "en": "Treat “trip complete” as a service state, not just a button. First define what must be certain for the rider: the bike has been accepted, charging has stopped, and any next step is trustworthy."
+    "fa": "پیش از طراحی صفحه‌ها، لحظه‌های تردید را فهرست کنید: «از کجا بفهمم این ایستگاه نزدیک است؟»، «آیا آب قابل استفاده است؟»، «بطری‌ام جا می‌شود؟» و «اگر کار نکرد چه کنم؟» سپس مهم‌ترین پاسخ را در همان نقطه‌ای قرار دهید که کاربر به آن نیاز دارد.",
+    "en": "Before drawing screens, list the moments of uncertainty: “How do I know this station is nearby?”, “Is the water available?”, “Will my bottle fit?”, and “What should I do if it does not work?” Then place each important answer at the point where the user needs it."
   }
 }
